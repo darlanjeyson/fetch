@@ -1,0 +1,29 @@
+/* #pasteis{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10vh;
+    flex-wrap: wrap;
+
+}
+
+#pasteis div{
+    width: 25vw;
+}
+
+.card {
+    height: 55vh;
+    width: 25vw;
+    margin-bottom: 10vh;
+}
+
+.card img {
+    height: 25vh;
+    width: 25vw;
+} */
+
+img{
+    width: 5vw;
+    border-radius: 50%;
+}
